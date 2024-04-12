@@ -17,9 +17,9 @@ By integrating this feature, the site empowers users to stay proactive in caring
 
 2️⃣ _**Project Team Description**_
 
-Mathew Daniel 😎 <br />
-Richarde Whiby 🎀 <br />
-Abdullah Ali 🍉 <br />
+Mathew Daniel 😎  - Git Control, Code, Hosting <br />
+Richarde Whiby 🎀 - Code, Presentation Slides, Demo <br /> 
+Abdullah Ali 🍉 - Code, Video, Documentation <br />
 
 3️⃣ _**Website Goals**_
 
@@ -56,7 +56,7 @@ The "Guideline" theme offered by the WordPress website met our expectations when
 
 6️⃣ _**Functionality**_
 
--Queries❓:
+-Queries❓: 
 
 -User Roles 👑: Admin, Chief Editor, Subscriber, User 
 
