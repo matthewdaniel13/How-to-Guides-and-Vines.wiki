@@ -56,7 +56,7 @@ The "Guideline" theme offered by the WordPress website met our expectations when
 
 6️⃣ _**Functionality**_
 
--Queries❓: 
+-Queries❓: Ebay Motors, Chris Fix, Advance Autos, Auto Zone, PRW, Popular Part Brands, Tips for beginners
 
 -User Roles 👑: Admin, Chief Editor, Subscriber, User 
 
