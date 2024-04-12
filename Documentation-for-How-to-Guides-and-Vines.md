@@ -28,7 +28,7 @@ Abdullah Ali 🍉 - Code, Video, Documentation <br />
 
 4️⃣ _**Content Structure**_
 
-Site Map 🗺️: 
+Site Map 🗺️: Feel free to use this link to zoom in https://whimsical.com/app-EhpBcf3pCSZW7FJLS1qBQM <br />
 ![app](https://github.com/matthewdaniel13/How-to-Guides-and-Vines/assets/98187420/b31dd856-065b-4ee8-8cc7-60ac0ce023f1) <br />
 
 Content Types 👾: <br />
